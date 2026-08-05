@@ -20,8 +20,8 @@ echo "[1/5] Docker is already installed."
 # Step 2: Check virtualization support (dismissed - dockur auto-detects)
 echo "[2/5] Downloading Windows 11 image (this takes 5-10 minutes)..."
 
-# Step 3: Pull the Windows image
-docker pull dockur/windows
+# Step 3: Pull the Windows image (note: 'dockurr' has a double-r)
+docker pull dockurr/windows
 
 # Step 4: Stop and remove any old container
 echo "[3/5] Cleaning up old containers..."
@@ -34,8 +34,9 @@ docker run -d \
   --name windows-vm \
   -p 8006:8006 \
   -p 3389:3389 \
+  -e VERSION="11" \
   --cap-add NET_ADMIN \
-  dockur/windows
+  dockurr/windows
 
 echo "[5/5] Done!"
 
