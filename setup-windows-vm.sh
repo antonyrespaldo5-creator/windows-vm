@@ -34,7 +34,7 @@ docker run -d \
   --name windows-vm \
   -p 8006:8006 \
   -p 3389:3389 \
-  -e VERSION="11" \
+  -e VERSION="10" \
   --cap-add NET_ADMIN \
   dockurr/windows
 
